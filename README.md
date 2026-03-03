@@ -1,8 +1,8 @@
-# OTEL Record Store
+# Streams Record Store
 
-Example Web Application Using OTel Web Instrumentation for the browser:
+Example Web Application Using OTel Web Instrumentation for the browser, Java OTel instrumentation with EDOT and Logstash logging with Streams:
 
-![Architecture](./screenshots/otel-frontend-sample-architecture.png)
+![Architecture](./images/streams-record-store-architecture.png)
 
 ## Local Setup
 
@@ -18,13 +18,17 @@ npm install
 
 Following the below steps will make available the OTel Record store application at `http://localhost:4173`:
 
-![OTel Record Store Screenshot](./screenshots/otel-record-store-home.png)
+![OTel Record Store Screenshot](./images/streams-record-store-home.png)
 
 ** Note: requires installation of [Docker](https://docs.docker.com/desktop/). **
 
 ```zsh
-docker-compose build
-docker-compose up
+# Start
+docker compose build
+docker compose up -d
+
+# Stop
+docker compose down
 ```
 
 To generate sample data [Playwright](https://playwright.dev/) is also required:
@@ -41,19 +45,11 @@ npm install
 npm run generate
 ```
 
-If you would like to generate your own events manually, simply run the `npm run dev` command to start the application locally on `http://localhost:4173`:
-
-```zsh
-cd records-ui
-npm install
-npm run generate
-```
-
 ## Dashboard
 
 The web vitals exported by the [custom web-vitals.instrumentation.ts](./records-ui/src/lib/telemetry/web-vitals.instrumentation.ts) can be visualized in a Kibana dashboard, similar to the below:
 
-![Core Web Vitals Dashboard](./screenshots/otel-core-web-vitals-dashboard.png)
+![Core Web Vitals Dashboard](./images/otel-core-web-vitals-dashboard.png)
 
 If you would like to import and try to use this dashboard, please use the exported NDJSON file [core-web-vitals-dashboard-export.ndjson](./dashboards/core-web-vitals-dashboard-export.ndjson).
 
