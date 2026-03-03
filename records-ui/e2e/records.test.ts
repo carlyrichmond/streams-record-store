@@ -3,7 +3,7 @@ test('assert records page loads with records', async ({ page }) => {
   await page.goto('/records');
 
   const header = await page.locator('h1');
-  expect(await header.textContent()).toBe('OTel Records');
+  expect(await header.textContent()).toBe('Streams Records');
 
   const cards = await page.getByTestId('record-card');
   expect(await cards.count()).toBeGreaterThanOrEqual(5);	

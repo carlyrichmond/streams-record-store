@@ -16,7 +16,7 @@
     <a class="company-header" href="/">
 		<img src={logo} class="logo" alt="vinyl record"/>
 		<h1 class="app-header" data-testid="company-header">
-        OTel Records 
+        Streams Records 
       </h1>
     </a>
   </header>

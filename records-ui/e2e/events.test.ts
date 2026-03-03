@@ -3,7 +3,7 @@ test('assert events page loads', async ({ page }) => {
   await page.goto('/events');
 
   const header = await page.locator('h1');
-  expect(await header.textContent()).toBe('OTel Records');
+  expect(await header.textContent()).toBe('Streams Records');
 
   const eventsLabel = await page.getByTestId('events-label');
   expect(await eventsLabel.textContent()).toBe('No events scheduled');

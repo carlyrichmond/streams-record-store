@@ -16,11 +16,11 @@ npm install
 
 ## Run
 
-Following the below steps will make available the OTel Record store application at `http://localhost:4173`:
+Following the below steps will make available the Streams Record store application at `http://localhost:4173`:
 
-![OTel Record Store Screenshot](./images/streams-record-store-home.png)
+![Streams Record Store Screenshot](./images/streams-record-store-home.png)
 
-** Note: requires installation of [Docker](https://docs.docker.com/desktop/). **
+**Note: requires installation of [Docker](https://docs.docker.com/desktop/).**
 
 ```zsh
 # Start

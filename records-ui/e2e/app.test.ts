@@ -3,7 +3,7 @@ test('assert home page loads', async ({ page }) => {
   await page.goto('/');
 
   const header = await page.locator('h1');
-  expect(await header.textContent()).toBe('OTel Records');
+  expect(await header.textContent()).toBe('Streams Records');
 });
 
 test('assert featured records are shown', async ({ page }) => {
